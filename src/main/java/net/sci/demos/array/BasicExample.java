@@ -1,7 +1,7 @@
 /**
  * 
  */
-package nets.sci.demos.array;
+package net.sci.demos.array;
 
 import java.util.Arrays;
 

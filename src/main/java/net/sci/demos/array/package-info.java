@@ -1,4 +1,4 @@
 /**
  * Sample programs demonstrating usage of arrays.
  */
-package nets.sci.demos.array;
+package net.sci.demos.array;
