@@ -56,8 +56,8 @@ public class BasicExample
             { 31, 32, 33, 34, 35 }, { 41, 42, 43, 44, 45 } });
 
         // Basic queries
-        System.out.println("array shape: " + Arrays.toString(array.size()));
-        System.out.println("array dimensions: " + array.dimensionality());
+        System.out.println("array shape: " + Arrays.toString(array.shape()));
+        System.out.println("array dimensions: " + array.ndims());
         System.out.println("array element class: " + array.elementClass());
         System.out.println("array.toString(): " + array.toString());
         System.out.println("array.printContent(): ");
